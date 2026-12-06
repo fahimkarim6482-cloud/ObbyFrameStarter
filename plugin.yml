@@ -1,0 +1,19 @@
+name: ObbyFrameStarter
+main: ObbyFrame\Starter\Main
+src-namespace-prefix: ObbyFrame\Starter
+version: 1.0.0
+api: 5.0.0
+load: POSTWORLD
+author: ObbyFrame
+description: A clean PocketMine-MP 5 starter plugin.
+
+commands:
+  hello:
+    description: Say hello to the server.
+    usage: "/hello"
+    permission: obbyframestarter.command.hello
+
+permissions:
+  obbyframestarter.command.hello:
+    description: Allows the user to use /hello.
+    default: true
